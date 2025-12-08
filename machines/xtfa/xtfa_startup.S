@@ -33,8 +33,7 @@ loop1end:
   call main
 
   # halt if returned from main
-  li a0,0x40000000
-  li a1,1
-  sw a1,4(a0)
+loop2:
+  j loop2
 
   unimp
